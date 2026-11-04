@@ -4,7 +4,7 @@
 
 ## 1. Dati identificativi del libro
 
-- Titolo di lavoro: **Da zero a cento in (età) anni** — l'età va inserita solo quando nota (PDF, sez. 2)
+- Titolo di lavoro: **Da zero a cento in 38 anni** — età confermata (04/11/2026); "zero" e "cento" restano da riempire di significato con le interviste (PDF, sez. 2)
 - Sottotitolo: **Il percorso di un imprenditore**
 - Categoria/genere: biografia/memoir a cura di un professionista (ghostwriter), basata su interviste biografiche (PDF, sottotitolo copertina + sez. 16-18)
 - Collana/serie: *da definire*

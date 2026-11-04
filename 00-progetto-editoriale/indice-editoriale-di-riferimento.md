@@ -1,4 +1,4 @@
-# Indice editoriale di riferimento — Da zero a cento in (età) anni
+# Indice editoriale di riferimento — Da zero a cento in 38 anni
 
 > ⚠️ **Provvisorio, non è ancora la baseline ufficiale.** Questi sono i 18 temi della traccia PDF fornita dall'autore ("Da zero a cento in (età) anni — Progetto editoriale", in `documento-originale/`) — un documento guida per le interviste biografiche, non un indice di capitoli già scritti. Il PDF stesso dice esplicitamente: *"Da quel materiale [le interviste] sarà possibile costruire l'indice definitivo, scegliere l'apertura del libro e definire la forma narrativa più adatta"* (sez. 17). Questa tabella va quindi trattata come **mappa dei temi da esplorare nelle interviste**, non come struttura dei capitoli finali — i capitoli veri potranno riorganizzare, unire o dividere questi temi.
 

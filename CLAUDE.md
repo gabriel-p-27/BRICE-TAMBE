@@ -1,8 +1,8 @@
 # CLAUDE.md
 
-## Progetto: Da zero a cento in (età) anni
+## Progetto: Da zero a cento in 38 anni
 
-- Titolo di lavoro: **Da zero a cento in (età) anni** — l'età va inserita appena nota, non va stimata o inventata
+- Titolo di lavoro: **Da zero a cento in 38 anni** — età confermata da Gabriele (04/11/2026); resta comunque da riconfermare titolo/sottotitolo definitivi con l'autore
 - Sottotitolo: **Il percorso di un imprenditore**
 - Strapline/bandella: *"Dalle radici africane alla realizzazione dei propri sogni e di quelli degli altri."*
 - Protagonista/autore: **Brice Tambe**, imprenditore, origini africane, residente/attivo a Doha (Qatar)
@@ -22,7 +22,7 @@ Guida di metodo per chi (umano o Claude) lavora su un progetto editoriale avviat
 
 `00-progetto-editoriale/brief-e-posizionamento.md` contiene le decisioni editoriali prese per questo libro: lettrice/lettore ideale, tono di voce, cosa evitare, promessa del libro. Va letto **prima** di impostare qualunque intervista o scrivere qualunque capitolo — orienta ogni pagina. Per questo progetto è già in gran parte compilato dalla traccia PDF dell'autore; le domande ancora aperte sono in `briefing-domande-per-autore.md`.
 
-Titolo, sottotitolo e timeline editoriale restano **da definire/confermare** finché non arrivano indicazioni esplicite dall'autore — non vanno mai inventati (in particolare: l'età nel titolo).
+Titolo e sottotitolo restano **di lavoro**, timeline editoriale **da definire**, finché non arrivano indicazioni esplicite dall'autore — non vanno mai inventati. L'età nel titolo (38 anni) è confermata; resta da confermare se "Da zero a cento in 38 anni" è il titolo definitivo o solo quello di lavoro.
 
 ## Struttura del repository
 
@@ -104,7 +104,7 @@ Prima di toccare l'impaginazione (o lo script che genera il `.docx`) leggere `00
 
 ## Cosa non fare
 
-- Non inventare titolo (soprattutto l'età nel titolo), sottotitolo o scadenze non ancora decise: lasciarli come "da definire".
+- Non inventare titolo, sottotitolo o scadenze non ancora decise: lasciarli come "da definire" (l'età nel titolo, 38 anni, è l'unico elemento già confermato).
 - Non attribuire al protagonista una partenza "dal nulla", pregiudizi/ostacoli specifici, o qualifiche/titoli non verificati — la traccia PDF lo richiede esplicitamente: tutto va verificato con lui, mai presunto.
 - Non presentare la sua storia come "formula universale" per l'integrazione o il successo imprenditoriale.
 - Non mescolare materiale grezzo (trascrizioni interviste) e testo definitivo nello stesso file.

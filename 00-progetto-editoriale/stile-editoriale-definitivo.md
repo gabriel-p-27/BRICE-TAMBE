@@ -1,4 +1,4 @@
-# Stile editoriale definitivo — Da zero a cento in (età) anni
+# Stile editoriale definitivo — Da zero a cento in 38 anni
 
 > Scheda tecnica: una volta bloccata, usare esattamente questi valori per ogni capitolo. I valori qui sotto sono quelli collaudati sul primo libro (Agnes Schiboni) — un buon punto di partenza, da personalizzare per il nuovo progetto (font diversi, colore diverso, simbolo diverso).
 
