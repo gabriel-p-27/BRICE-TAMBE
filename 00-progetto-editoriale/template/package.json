@@ -1,0 +1,11 @@
+{
+  "name": "master-editoriale-libri-template",
+  "private": true,
+  "description": "Generatore del template .docx di riferimento per lo stile editoriale del libro",
+  "scripts": {
+    "genera": "node genera-template-capitolo.js"
+  },
+  "dependencies": {
+    "docx": "^9.0.0"
+  }
+}
