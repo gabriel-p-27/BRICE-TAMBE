@@ -4,14 +4,14 @@
 
 | Sezione | Stato | Parole | Note |
 |---|---|---|---|
+| Interviste biografiche | ⚪ | — | Non ancora iniziate — vedi `briefing-domande-per-autore.md` |
 | Prefazione | ⚪ | — | |
-| Nota dell'autore/autrice | ⚪ | — | |
+| Nota dell'autore | ⚪ | — | |
 | Introduzione | ⚪ | — | |
-| Capitolo 1 | ⚪ | — | |
-| ... | ⚪ | — | |
+| Capitoli (da costruire dopo le interviste, vedi indice provvisorio a 18 temi) | ⚪ | — | |
 | Conclusione | ⚪ | — | |
 | Ringraziamenti | ⚪ | — | |
-| Chi è [autore/autrice] | ⚪ | — | |
+| Chi è Brice Tambe | ⚪ | — | |
 | Contatti | ⚪ | — | |
 
-**Prossimo passo consigliato:** compilare prima l'indice editoriale e il brief, poi iniziare dal capitolo più fondativo per tono e identità.
+**04/11/2026**: repository creato (da template), traccia PDF dell'autore ricevuta e analizzata, brief e indice provvisorio compilati a partire dal PDF. Progetto ancora **probabile, non confermato**. Prossimo passo: rispondere alle domande aperte in `briefing-domande-per-autore.md`, poi avviare le interviste biografiche.

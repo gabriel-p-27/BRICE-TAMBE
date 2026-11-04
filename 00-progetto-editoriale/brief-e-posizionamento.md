@@ -1,86 +1,77 @@
 # Brief e posizionamento del libro
 
-> Compila questa scheda **prima** di scrivere qualunque capitolo: ogni pagina del libro deve restare coerente con le risposte qui sotto. Non è un modulo burocratico — è la bussola: quando in fase di scrittura non è chiaro se un tono, un esempio o un argomento ci sta, si torna qui.
->
-> Le domande sono una traccia, non un questionario rigido: rispondi con frasi vere, anche imperfette. Meglio una risposta onesta e breve di una elaborata ma vaga.
+> Compilato il 04/11/2026 incrociando la traccia PDF "Da zero a cento in (età) anni — Progetto editoriale" fornita dall'autore (salvata in `documento-originale/`). Dove il PDF risponde già, la risposta è riportata con riferimento alla sezione del PDF; dove non risponde, resta "da definire" — vedi `briefing-domande-per-autore.md` per le domande ancora aperte da fare a Brice Tambe.
 
 ## 1. Dati identificativi del libro
 
-- Titolo di lavoro: *da definire*
-- Sottotitolo (opzionale): *da definire*
-- Categoria/genere (es. crescita personale, memoir, manuale pratico, saggio narrativo): 
-- Eventuale collana o serie di cui fa parte:
+- Titolo di lavoro: **Da zero a cento in (età) anni** — l'età va inserita solo quando nota (PDF, sez. 2)
+- Sottotitolo: **Il percorso di un imprenditore**
+- Categoria/genere: biografia/memoir a cura di un professionista (ghostwriter), basata su interviste biografiche (PDF, sottotitolo copertina + sez. 16-18)
+- Collana/serie: *da definire*
 
 ## 2. Autore/autrice
 
-- Nome:
-- Professione/ruolo attuale:
-- Percorso in breve: cosa ha fatto prima di arrivare a scrivere questo libro?
-- Credenziali/esperienza che rendono credibile parlare di questo tema (percorso di studio, anni di pratica, casi seguiti, certificazioni...):
-- Perché **questo libro, ora**: cosa lo/la spinge a scriverlo in questo momento della sua vita/carriera?
-- C'è una storia personale, un episodio fondativo, che ha innescato il bisogno di scriverlo?
+- Nome: **Brice Tambe**
+- Professione/ruolo attuale: imprenditore, attivo a Doha (Qatar); ha un'attività di consulenza (vedi TikTok [@bt_consultancy_n_servces](https://www.tiktok.com/@bt_consultancy_n_servces)) — dettagli da confermare con lui
+- Percorso in breve: origini africane → infanzia e formazione → viaggi → arrivo e costruzione di una carriera a Doha → da imprenditore per sé ad accompagnatore di progetti imprenditoriali altrui (PDF, sez. 1, 3-11)
+- Credenziali/esperienza: *da verificare con lui* — il PDF stesso richiede esplicitamente di non riportare titoli/qualifiche/nomi di società senza prima verificarli (sez. 6, 16)
+- Perché questo libro, ora: *da definire — non emerge dal PDF*
+- Episodio fondativo: da far emergere nelle interviste (le aree indicate dal PDF: origini/infanzia, radici africane, primi sogni — sez. 3-5)
 
 ## 3. Lettrice/lettore ideale (persona)
 
-- Chi è: età indicativa, momento di vita, situazione (es. "donna 35-50 anni, in un momento di transizione professionale o personale"):
-- Qual è il problema, dolore o desiderio che vive **adesso**, prima di aprire il libro?
-- Cosa ha già provato per risolverlo (altri libri, terapie, corsi, consigli) e perché non ha funzionato del tutto?
-- Cosa spera di trovare aprendo *questo* libro?
-- Quali obiezioni o scetticismi potrebbe avere verso il tema (es. diffidenza verso il "new age", scetticismo verso l'ennesimo manuale di crescita personale)?
-- Cosa deve **provare** (emotivamente) mentre legge?
-- Cosa deve **pensare/capire** dopo aver chiuso il libro?
-- Cosa deve **fare concretamente** dopo aver chiuso il libro (un'azione, una decisione, un cambio di prospettiva)?
+- Chi è: **i connazionali e altri giovani africani che desiderano costruire un futuro all'estero**; più in generale, chi intraprende, chi vive un'esperienza di migrazione, chi cerca un rapporto più concreto tra aspirazioni e responsabilità (PDF, sez. 10 e 18)
+- Problema/desiderio: cercare orientamento e fiducia per costruire un percorso di crescita personale e professionale partendo da condizioni difficili
+- Cosa ha già provato prima: *da definire*
+- Cosa spera di trovare: una testimonianza credibile nella quale riconoscersi — non una formula o una ricetta (PDF, sez. 10 e 18, esplicito: "senza presentarla come una formula universale")
+- Obiezioni/scetticismi: diffidenza verso le storie di successo presentate come ricette facili o come "partenza dal nulla" romanzata — il PDF chiede esplicitamente di evitarlo se non corrisponde alla sua vera esperienza (sez. 2)
+- Cosa deve provare: riconoscimento, ispirazione concreta (non astratta)
+- Cosa deve pensare/capire: che aspirazioni, competenze e possibilità condivise si costruiscono progressivamente, attraverso lavoro reale — non per scorciatoie (PDF, chiusura sez. 18)
+- Cosa deve fare concretamente dopo: *da definire* — plausibile un rimando ai contatti/social del protagonista in chiusura, da confermare
 
 ## 4. Posizionamento rispetto al mercato
 
-- Titoli/autori simili già sul mercato su questo tema (2-3 esempi):
-- Cosa fa *questo* libro di diverso o meglio rispetto a quei titoli (l'angolo unico, il metodo proprietario, la voce dell'autore/autrice, l'esperienza diretta):
-- Cosa **non** è questo libro (per evitare aspettative sbagliate — es. "non è un manuale tecnico", "non è un libro di auto-aiuto generico"):
+*Da definire — non trattato nel PDF.*
 
 ## 5. Promessa e trasformazione
 
-- La promessa del libro in **una frase** (cosa offre che altri libri simili non offrono):
-- Stato di partenza del lettore/lettrice (dove si trova prima) → stato di arrivo (dove arriva dopo aver letto e applicato):
-- Il risultato tangibile che il lettore/lettrice porta via (uno strumento, una consapevolezza, un metodo applicabile, non solo ispirazione):
+- Promessa in una frase: **raccontare come una persona abbia progressivamente trasformato le proprie aspirazioni in competenze, le competenze in iniziative e le iniziative in possibilità condivise con altri** (PDF, chiusura sez. 18, quasi citazione letterale)
+- Stato di partenza → arrivo: da uno **"zero"** che il libro stesso indaga con lui (può essere condizione economica, assenza di contatti in un nuovo Paese, disorientamento, o un progetto che esisteva solo nell'immaginazione — PDF sez. 2) a un **"cento"** altrettanto da definire con lui (un risultato, l'autonomia, la fiducia ricevuta, la libertà di scegliere come vivere — PDF sez. 2). Il titolo stesso è costruito per essere riempito di significato dalla sua testimonianza, non da una definizione esterna.
+- Risultato tangibile per chi legge: una testimonianza/esempio concreto da cui trarre orientamento, non uno strumento pratico tipo manuale.
 
 ## 6. Tono di voce
 
-- Aggettivi guida (3-5, es. "diretto, caldo, pratico, mai paternalistico"):
-- Persona grammaticale: si dà del tu o del lei al lettore/lettrice?
-- Livello di linguaggio tecnico: i concetti specialistici (es. numerologia, human design, teoria del colore) vanno sempre spiegati in linguaggio semplice, o si può presupporre un lettore già introdotto al tema?
-- Uso di aneddoti/esperienze personali dell'autore/autrice: sì, quanto spesso, con che equilibrio rispetto al contenuto pratico?
-- Uso di casi/testimonianze di terzi: sì/no, sempre anonimizzati salvo consenso esplicito (vedi `CLAUDE.md`).
-- Cosa evitare assolutamente (es. tono da guru, promesse magiche non supportate, giudizio verso il lettore, gergo settoriale non spiegato, eccesso di citazioni):
+- Aggettivi guida: **personale, accessibile, capace di unire riflessione e racconto** (PDF, sez. 18, quasi letterale)
+- Persona grammaticale: **probabilmente prima persona**, ma non ancora deciso — il PDF dice esplicitamente che va valutato dopo i primi colloqui con lui (sez. 18)
+- Linguaggio tecnico: non è un libro tecnico/manuale — linguaggio narrativo, costruito per "scene" (luogo preciso, incontro, conversazione, decisione — PDF sez. 17)
+- Uso di aneddoti: centrale, è la struttura portante del libro — ogni tema va raccontato attraverso episodi concreti, non descrizioni generali (PDF, sez. 3 e 17)
+- Uso di testimonianze di terzi: sì — clienti, collaboratori, persone aiutate dal protagonista; sempre con consenso o in forma anonima (PDF, sez. 12, coerente con CLAUDE.md)
+- Cosa evitare assolutamente:
+  - presentare la storia come "formula universale" (PDF, sez. 10)
+  - attribuire una partenza "dal nulla" se non corrisponde alla sua esperienza reale (PDF, sez. 2)
+  - presumere pregiudizi/ostacoli se non sono effettivamente presenti nella sua esperienza (PDF, sez. 9)
+  - giudicare una decisione passata solo alla luce del risultato finale, col senno di poi (PDF, sez. 14)
+  - riportare titoli, qualifiche, nomi di società o date senza prima averli verificati (PDF, sez. 6 e 16)
 
 ## 7. Struttura e formato dei contenuti
 
-- Il libro è saggio puro, narrativo con esercizi, o un misto?
-- Ogni capitolo prevede elementi pratici (esercizi, schede, checklist, domande di riflessione) oltre al testo continuo?
-- Lunghezza target indicativa (parole totali, parole per capitolo):
-- Ci sono elementi ricorrenti da ripetere capitolo per capitolo (es. una sintesi finale, una domanda guida, una citazione d'apertura)?
+- Narrativo puro (biografia/memoir), non un saggio con esercizi o schede
+- Elementi pratici (esercizi, checklist): non previsti — natura narrativa, non un manuale
+- Lunghezza target: *da definire*
+- Elementi ricorrenti capitolo per capitolo: *da definire* — non indicati nel PDF
 
-## 8. Coerenza con altri progetti dell'autore/autrice
+## 8. Coerenza con altri progetti dell'autore
 
-- L'autore/autrice ha già altri libri, un brand personale, un metodo con un nome proprio? Il libro deve richiamarli esplicitamente o restare autonomo?
-- C'è materiale (sito, canali social, altri libri) con cui il tono e i contenuti devono restare coerenti?
+- Ha un'attività di consulenza con un nome proprio, visibile su TikTok: [@bt_consultancy_n_servces](https://www.tiktok.com/@bt_consultancy_n_servces) — da confrontare con lui se e come richiamarla nel libro (probabile nei contatti di chiusura)
 
 ## 9. Call to action finale
 
-- Cosa deve fare il lettore/lettrice dopo aver chiuso il libro (visitare un sito, contattare l'autore/autrice, iscriversi a qualcosa, applicare da solo un metodo, leggere un altro libro dello stesso autore)?
-- Vanno inseriti contatti/riferimenti nel libro stesso (di norma in apparati di chiusura, vedi `01-manoscritto/02-chiusura/`)?
+*Da definire* — non trattato esplicitamente nel PDF. Ipotesi ragionevole (da confermare, non da dare per scontata): rimando ai contatti/social dell'autore per chi volesse seguire il suo lavoro di consulenza/accompagnamento imprenditoriale.
 
 ## 10. Struttura confermata
 
-Vedi `indice-editoriale-di-riferimento.md`.
+Vedi `indice-editoriale-di-riferimento.md` — i 18 temi della traccia PDF, **provvisori**: il PDF stesso dice che l'indice definitivo si potrà costruire solo dopo le interviste (sez. 17).
 
 ## 11. Timeline editoriale
 
-*Da definire.*
-
-| Fase | Scadenza target | Note |
-|---|---|---|
-| Prima stesura capitoli | | |
-| Revisione interna | | |
-| Apparati (prefazione, intro, conclusione, back matter) | | |
-| Editing / correzione bozze | | |
-| Consegna definitiva | | |
+*Da definire.* Il PDF descrive un percorso di interviste in più incontri (sez. 17) prima ancora di poter stimare una timeline di scrittura.
