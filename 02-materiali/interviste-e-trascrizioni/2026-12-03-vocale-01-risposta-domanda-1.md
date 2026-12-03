@@ -1,6 +1,7 @@
 # Intervista — vocale di Brice Tambe (risposta alla Domanda 1)
 
 **Data ricezione:** 2026-12-03
+**Durata vocale:** 2:28
 **Canale:** vocale di Brice Tambe, relayato da Gabriele dopo aver inviato a Brice l'intera traccia del libro
 **Domanda di riferimento:** Traccia domande, Sezione 1 "Il senso del titolo e del progetto", Domanda 1 — *"Questo libro si chiama 'Da zero a cento in 38 anni'. Per te, cos'era davvero lo 'zero' da cui sei partito?"*
 **Lingua originale:** inglese (non tradotta — il manoscritto sarà in inglese, questa è materia prima)
