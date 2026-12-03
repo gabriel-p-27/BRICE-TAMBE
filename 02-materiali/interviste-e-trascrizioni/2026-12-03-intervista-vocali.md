@@ -47,3 +47,24 @@
 ### Note di verifica
 
 - Nessun nome, data o dato documentabile da verificare in questa risposta — è una riflessione personale sul significato del titolo, coerente con quanto detto nel Vocale 1.
+
+---
+
+## Vocale 3 — risposta alla Domanda 3
+
+**Durata vocale:** 1:15
+**Domanda di riferimento:** Traccia domande, Sezione 2 "Le origini e l'infanzia", Domanda 3 — *"Se dovessi scegliere un solo ricordo d'infanzia che racconta chi eri da bambino, qual è — e in che luogo è ambientato?"*
+
+### Trascrizione (fedele all'audio)
+
+> Okay. The answer to this question, I would say that if I have to choose one childhood memory, it was the moments I shared with my grandmother in the village after I lost my parents. Such moments will always be in my memory. It shaped the person in me, because being taken care of or being brought up by my grandmother, it made me this person that I am today. So I will never forget such moments. In fact, for the past 16 years since she left, those memories are still in my head. So I could say that I would choose the memories that I shared with my grandmother in the village. I would choose those memories. It captures me as a child and what I have become today.
+
+### A quali temi si collega
+
+- **Tema 2 — Le origini e l'infanzia** (risposta diretta alla Domanda 3): il ricordo scelto è il tempo vissuto con la nonna nel villaggio, dopo la perdita dei genitori — luogo: il villaggio già citato nel Vocale 1.
+- Rafforza il filo già aperto nei Vocali 1-2: la nonna come figura centrale che "lo ha reso la persona che è oggi" — utile per il capitolo sulle origini, da intrecciare con aneddoti più specifici (quali momenti, quali abitudini) ancora da chiedere.
+- Resta aperto (da chiedere, non presumere): un episodio concreto, specifico, di quei momenti con la nonna — per ora resta una descrizione generale, utile uno o più follow-up con "mi racconti un momento preciso?".
+
+### Note di verifica
+
+- "Per the past 16 years since she left" → nonna scomparsa 16 anni fa rispetto a oggi (2026): coerente con la data del Vocale 1 (dicembre 2010). Nessuna discrepanza, anzi conferma la cronologia.
