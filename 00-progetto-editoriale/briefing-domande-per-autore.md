@@ -11,7 +11,7 @@
 
 1. Il titolo di lavoro è confermato, o Brice ha già un titolo diverso in mente?
 2. È un libro a sé, o Brice immagina una serie/collana (come "Il cielo comincia da un ramo", che è volume 1 di una trilogia)?
-3. In che lingua va scritto il libro — italiano, o anche un'edizione in inglese/altra lingua (vista la sua base internazionale a Doha)?
+3. ~~In che lingua va scritto il libro~~ — **risolto (03/12/2026): manoscritto in inglese.**
 4. Perché questo libro, ora — cosa lo spinge a raccontare la propria storia in questo momento della sua vita/carriera? (non emerge dal PDF)
 
 ## 2. Le interviste biografiche

@@ -8,6 +8,7 @@
 - Sottotitolo: **Il percorso di un imprenditore**
 - Categoria/genere: biografia/memoir a cura di un professionista (ghostwriter), basata su interviste biografiche (PDF, sottotitolo copertina + sez. 16-18)
 - Collana/serie: *da definire*
+- Lingua del manoscritto: **inglese** (confermato da Gabriele, 03/12/2026)
 
 ## 2. Autore/autrice
 
