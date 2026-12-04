@@ -4,7 +4,7 @@
 
 | Sezione | Stato | Parole | Note |
 |---|---|---|---|
-| Interviste biografiche | 🟡 | — | Avviate 03/12/2026 — Domanda 1 ricevuta e trascritta |
+| Interviste biografiche | 🟡 | — | Avviate 03/12/2026 — 3 vocali ricevuti e trascritti (Domande 1-3), altri ~7 in arrivo |
 | Prefazione | ⚪ | — | |
 | Nota dell'autore | ⚪ | — | |
 | Introduzione | ⚪ | — | |
@@ -16,4 +16,6 @@
 
 **04/11/2026**: repository creato (da template), traccia PDF dell'autore ricevuta e analizzata, brief e indice provvisorio compilati a partire dal PDF. Età confermata da Gabriele: **38 anni** → titolo "Da zero a cento in 38 anni". Preparata la traccia delle ~20 domande per l'intervista biografica (`02-materiali/interviste-e-trascrizioni/00-traccia-domande-intervista.md`), rivolte direttamente a Brice Tambe, pronta per chi condurrà l'incontro. Progetto ancora **probabile, non confermato**.
 
-**03/12/2026**: lingua del manoscritto confermata da Gabriele: **inglese** (resoconti di lavoro restano in italiano). Interviste biografiche avviate: Brice ha ricevuto l'intera traccia e ha iniziato a rispondere via vocali. Ricevuta e trascritta la prima risposta (Domanda 1, tema "Il senso del titolo e del progetto") — vedi `02-materiali/interviste-e-trascrizioni/2026-12-03-vocale-01-risposta-domanda-1.md`. Prossimo passo: continuare a raccogliere le risposte man mano che arrivano, verificare le date solo quando servirà incrociarle, rispondere alle domande aperte residue in `briefing-domande-per-autore.md`.
+**03/12/2026**: lingua del manoscritto confermata da Gabriele: **inglese** (resoconti di lavoro restano in italiano). Interviste biografiche avviate: Brice ha ricevuto l'intera traccia e ha iniziato a rispondere via vocali. Ricevute e trascritte le prime 3 risposte (Domande 1-3) — vedi `02-materiali/interviste-e-trascrizioni/2026-12-03-intervista-vocali.md` (un file per sessione/giornata, una sezione per vocale).
+
+**04/12/2026**: Gabriele conferma che arriveranno in totale circa una decina di vocali (il prossimo, 2:23, risponde probabilmente alla Domanda 4 — "Le radici africane e l'identità"). Piano concordato: raccoglierli tutti man mano, poi — una volta ascoltati — segnalare a Gabriele, tema per tema, quali domande di follow-up porre a Brice per approfondire e arrivare a capitoli ampi (non solo risposte sintetiche alla traccia iniziale). Prossimo passo: continuare a trascrivere i vocali in arrivo, verificare le date solo quando servirà incrociarle, rispondere alle domande aperte residue in `briefing-domande-per-autore.md`.
