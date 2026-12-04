@@ -16,7 +16,7 @@
 - Paese d'origine: **Camerun** — confermato direttamente da lui nelle interviste (vocale 5, 04/12/2026)
 - Professione/ruolo attuale: imprenditore, attivo a Doha (Qatar); ha un'attività di consulenza (vedi TikTok [@bt_consultancy_n_servces](https://www.tiktok.com/@bt_consultancy_n_servces)) — dettagli da confermare con lui
 - Percorso in breve: origini africane → infanzia e formazione → viaggi → arrivo e costruzione di una carriera a Doha → da imprenditore per sé ad accompagnatore di progetti imprenditoriali altrui (PDF, sez. 1, 3-11)
-- Credenziali/esperienza: *da verificare con lui* — il PDF stesso richiede esplicitamente di non riportare titoli/qualifiche/nomi di società senza prima verificarli (sez. 6, 16)
+- Credenziali/esperienza: riferito direttamente da lui nelle interviste (vocali 6-8, 04/12/2026) — laurea in economia e business management; arrivato a Doha ha lavorato prima in un settore diverso (non specificato), poi ha fatto esperienza in aziende di business management prima di avviare la propria azienda di consulenza. **Resta comunque da verificare formalmente** (titolo di studio, nome della società) prima di riportarlo nel manoscritto come dato definitivo — il PDF lo richiede esplicitamente (sez. 6, 16)
 - Perché questo libro, ora: *da definire — non emerge dal PDF*
 - Episodio fondativo: da far emergere nelle interviste (le aree indicate dal PDF: origini/infanzia, radici africane, primi sogni — sez. 3-5)
 
