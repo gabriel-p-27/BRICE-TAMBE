@@ -13,6 +13,7 @@
 ## 2. Autore/autrice
 
 - Nome: **Brice Tambe**
+- Paese d'origine: **Camerun** — confermato direttamente da lui nelle interviste (vocale 5, 04/12/2026)
 - Professione/ruolo attuale: imprenditore, attivo a Doha (Qatar); ha un'attività di consulenza (vedi TikTok [@bt_consultancy_n_servces](https://www.tiktok.com/@bt_consultancy_n_servces)) — dettagli da confermare con lui
 - Percorso in breve: origini africane → infanzia e formazione → viaggi → arrivo e costruzione di una carriera a Doha → da imprenditore per sé ad accompagnatore di progetti imprenditoriali altrui (PDF, sez. 1, 3-11)
 - Credenziali/esperienza: *da verificare con lui* — il PDF stesso richiede esplicitamente di non riportare titoli/qualifiche/nomi di società senza prima verificarli (sez. 6, 16)

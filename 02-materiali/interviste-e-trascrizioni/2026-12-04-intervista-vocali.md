@@ -29,3 +29,25 @@
 - "Polygamous family": dato delicato e rilevante per il capitolo — da riprendere con rispetto, senza presumere dettagli non detti (quante mogli, quanti fratelli da altre unioni) finché non viene chiesto esplicitamente.
 - Fratelli/sorelle: per ora solo il numero (3 fratelli oltre a lui, 1 femmina) — nessun nome, quindi nessuna anonimizzazione necessaria al momento; se in futuro vengono nominati e citati direttamente, valutare consenso come per le altre persone terze.
 - "Aunties and uncles who lived abroad in the city": espressione da chiarire in un round successivo — non presumere se "abroad" significhi estero o un'altra città del proprio Paese.
+
+---
+
+## Vocale 5 — risposta alla Domanda 5
+
+**Durata vocale:** 1:17
+**Domanda di riferimento:** Traccia domande, Sezione 3 "Le radici africane e l'identità", Domanda 5 — *"Qual è il legame più forte che senti ancora oggi con le tue origini, e come è cambiato da quando vivi all'estero?"*
+
+### Trascrizione (fedele all'audio)
+
+> This is another important and interesting question. I am somebody who, yes, I'm a Christian, but I'm still connected to my roots, my culture, because I grew up in the village and I know a lot about the culture. Unfortunately, when I moved abroad, we have our cultural group that still makes me feel very connected to my roots. So not much has changed, because through the cultural group that we have here, and we have those gatherings once a month. We showcase our culture, so it makes me still feel very connected to my roots. So not much has changed, and anytime I go back home, I still feel the same. I still have the same feeling. So whether I'm back home in my country, Cameroon, or I'm abroad, I'm still very much connected to my roots. So the culture is a strong connection to my roots.
+
+### A quali temi si collega
+
+- **Tema 3 — Le radici africane e l'identità** (risposta diretta alla Domanda 5): il legame più forte è la cultura d'origine, mantenuta viva tramite un gruppo culturale della comunità all'estero, con incontri mensili in cui si "mette in scena" la cultura; dice che il legame non è cambiato vivendo fuori dal Paese.
+- **Primo dato geografico esplicito ricevuto direttamente da lui: il Paese d'origine è il Camerun.** Finora brief e CLAUDE.md parlavano solo di "origini africane" in generale — da riportare ora come confermato.
+- Si definisce cristiano, mantenendo comunque un forte legame con la cultura/tradizione del villaggio — utile per il tono del capitolo, da non far diventare un tema religioso a sé se lui non lo approfondisce oltre.
+
+### Note di verifica
+
+- "Camerun" è un dato che lui stesso fornisce in modo diretto e sicuro (non con incertezza, a differenza della data del Vocale 4) — da trattare come confermato, non da riverificare oltre.
+- "Gruppo culturale" e "gatherings once a month": non ha nome né luogo specifico, per ora — se emergerà il nome dell'associazione o altre persone coinvolte, valutare se serve consenso/anonimato.
