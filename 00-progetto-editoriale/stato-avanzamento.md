@@ -4,7 +4,7 @@
 
 | Sezione | Stato | Parole | Note |
 |---|---|---|---|
-| Interviste biografiche | 🟡 | — | Avviate 03/12/2026 — 3 vocali ricevuti e trascritti (Domande 1-3), altri ~7 in arrivo |
+| Interviste biografiche | 🟡 | — | Avviate 03/12/2026 — 4 vocali ricevuti e trascritti (Domande 1-4), altri ~6 in arrivo |
 | Prefazione | ⚪ | — | |
 | Nota dell'autore | ⚪ | — | |
 | Introduzione | ⚪ | — | |
