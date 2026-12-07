@@ -88,7 +88,7 @@
 - **Tema 4 — I primi sogni** (risposta diretta alla Domanda 7): non indica un singolo momento/scena di svolta, ma un lavoro progressivo verso il sogno fin dalla scuola secondaria — vendita di arachidi a scuola, un "call box" telefonico all'università.
 - Racconta la transizione villaggio → città nel percorso di studi, già introdotta nei Vocali 1, 3 e 4.
 - Momento emotivamente forte: dopo la morte della nonna, dice di essersi parlato allo specchio per motivarsi ("Bryce, you are going to become this person tomorrow") — materiale molto forte per il libro, da trattare con cura.
-- **Nota sul nome**: qui si rivolge a se stesso chiamandosi "Bryce" (non "Brice") — probabile imprecisione della trascrizione automatica del vocale, non un dato da riportare: il nome resta Brice Tambe salvo conferma diversa.
+- **Nota sul nome**: qui si rivolge a se stesso chiamandosi "Bryce" (non "Brice") — probabile imprecisione della trascrizione automatica del vocale. **Confermato da Gabriele (07/12/2026): il nome è "Brice", con la "i".**
 
 ### Note di verifica
 
