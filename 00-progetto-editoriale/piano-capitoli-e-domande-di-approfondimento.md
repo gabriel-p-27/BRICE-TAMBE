@@ -21,10 +21,12 @@
 - Oggi è titolare di una **business management consultancy company** (coerente col TikTok @bt_consultancy_n_servces) — il "cento" del titolo, vissuto come sogno realizzato ma "in continua evoluzione".
 - Mantiene il legame con le radici tramite un gruppo culturale della comunità camerunense a Doha, con incontri mensili.
 
-**Temi/motivi narrativi ricorrenti** (utili come fili conduttori del libro):
-- Lo **specchio**: si parla/motiva guardandosi allo specchio, sia dopo la morte della nonna sia all'arrivo in Qatar ("Bryce, you are going to succeed").
-- Si descrive come **"a fighter"** — parola che usa lui stesso per la svolta del 2013.
-- Impulso imprenditoriale presente fin da bambino: vendita di arachidi a scuola, "call box" telefonico all'università, allevamento di pollame dopo la laurea — un filo coerente fino all'azienda di oggi.
+**Motivi narrativi fissi** (confermati da Gabriele il 07/12/2026 — fili conduttori di *tutto* il libro, non di un solo capitolo):
+- **Lo zero**: non solo l'evento di partenza (la perdita della nonna), ma il modo in cui da lì in poi affronta e interagisce col mondo — il punto zero da cui parte ogni sua azione successiva.
+- **Lo specchio**: sintomo ricorrente di automotivazione — si parla/motiva guardandosi allo specchio, sia dopo la morte della nonna sia all'arrivo in Qatar ("Bryce, you are going to succeed"). Da riconoscere e riprendere ogni volta che riemerge nei prossimi vocali.
+- **L'istinto**: l'impulso imprenditoriale presente fin da bambino (arachidi a scuola, "call box" all'università, allevamento di pollame dopo la laurea) — l'idea che chi ascolta il proprio istinto riesce a realizzare una visione imprenditoriale. Un filo coerente fino all'azienda di oggi.
+
+(resta inoltre valido, come nota minore: si descrive anche come **"a fighter"** per la svolta del 2013 — da tenere presente ma non promosso a motivo fisso come i tre sopra.)
 
 **Persone nominate finora** (da trattare con attenzione quando si scriverà):
 - **Nonna**: nessun nome proprio dato finora.
@@ -84,11 +86,17 @@ In alternativa, se preferisci un incipit più "scenico" per agganciare subito il
 
 ## 5. Domande di follow-up consigliate prima di scrivere ogni capitolo
 
-**Per il Capitolo 1 (Origini) — opzionali, arricchiscono ma non bloccano la prima bozza:**
-- Mi racconti un episodio preciso, concreto, vissuto con tua nonna nel villaggio (un momento, un giorno specifico)?
-- La tua famiglia era poligamica: quanto vuoi che il libro ne parli, e c'è qualcosa che vuoi specificare su questo?
-- "I tuoi zii che vivevano all'estero in città" — intendevi un altro Paese o un'altra città del Camerun?
-- Vuoi che i tuoi fratelli/sorelle compaiano nel libro con un nome, o resta meglio non nominarli?
+**Per il Capitolo 1 (Origini) — round 2, confermate il 07/12/2026, da inviare a Brice:**
+
+Breve spiegazione da anteporre (da tradurre in inglese insieme alle domande):
+
+> Le tue prime risposte sono perfette per iniziare a scrivere il primo capitolo del libro, quello sulle tue origini. Prima di scriverlo vorremmo farti qualche domanda in più, per renderlo più ricco di dettagli ed episodi concreti.
+
+Domande:
+1. Mi racconti un episodio preciso, un giorno specifico, vissuto con tua nonna nel villaggio — dove eravate, cosa stava succedendo, cosa ha detto o fatto?
+2. Ci hai raccontato che la tua famiglia era poligamica. Quanto vuoi che il libro ne parli? C'è qualcosa che vuoi specificare, o qualcosa che preferisci lasciare sullo sfondo?
+3. Quando parli degli zii che vivevano "all'estero, in città" e vi sostenevano economicamente — intendevi un altro Paese, o un'altra città del Camerun?
+4. I tuoi fratelli e tua sorella: vuoi che compaiano nel libro con i loro nomi, o preferisci che restino senza nome?
 
 **Per il Capitolo 2 (Sogno e studi) — opzionale:**
 - Mi racconti un cliente o un episodio preciso di quando vendevi arachidi a scuola, o del "call box" all'università?
