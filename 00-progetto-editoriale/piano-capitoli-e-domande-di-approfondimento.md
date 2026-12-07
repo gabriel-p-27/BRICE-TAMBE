@@ -100,9 +100,9 @@ Domande:
 
 **Versione inglese, pronta da inviare a Brice:**
 
-> Brice, I just want to say — thank you for your words so far. This is such a moving way to begin telling the story of your life, and it already feels like the real beginning of the book.
+> Brice, I just want to say, thank you for your words so far. This is such a moving way to begin telling the story of your life, and it already feels like the real beginning of the book.
 >
-> I also want to tell you, with real excitement: these past weeks I've been deeply immersed in another book project — for the daughter of one of the most famous names in Italian entertainment — and it took up so much of my time and focus. But now I can finally dive fully into your story, and honestly, I couldn't be happier about it. Your life has so much depth in it, and I'm genuinely excited to keep building this book with you.
+> I also want to tell you, with real excitement, that these past weeks I've been deeply immersed in another book project, for the daughter of one of the most famous names in Italian entertainment, and it took up so much of my time and focus. But now I can finally dive fully into your story, and honestly, I couldn't be happier about it. Your life has so much depth in it, and I'm genuinely excited to keep building this book with you.
 >
 > Your first answers are perfect for starting to write the opening chapter, the one about your origins. Before we write it, we'd like to ask you a few more questions, so we can make it richer in detail and in real moments.
 >
