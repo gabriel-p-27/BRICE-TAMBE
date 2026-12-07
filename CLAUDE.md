@@ -4,6 +4,7 @@
 
 - Titolo di lavoro: **Da zero a cento in 38 anni** — età confermata da Gabriele (04/11/2026); resta comunque da riconfermare titolo/sottotitolo definitivi con l'autore
 - Lingua del manoscritto: **inglese** — confermato da Gabriele (03/12/2026). I resoconti di lavoro tra Gabriele e Claude restano in italiano; le trascrizioni delle interviste restano nella lingua originale in cui Brice risponde (di norma inglese), senza tradurle
+- Stile di scrittura: **mai trattini lunghi (em dash) nella prosa**, né nel manoscritto né nei messaggi diretti a Brice, da sostituire con virgole o periodi brevi (richiesto da Gabriele, 07/12/2026), vedi `00-progetto-editoriale/brief-e-posizionamento.md`, sez. 6
 - Sottotitolo: **Il percorso di un imprenditore**
 - Strapline/bandella: *"Dalle radici africane alla realizzazione dei propri sogni e di quelli degli altri."*
 - Protagonista/autore: **Brice Tambe**, imprenditore, origini africane, residente/attivo a Doha (Qatar)

@@ -49,6 +49,7 @@
 - Uso di aneddoti: centrale, è la struttura portante del libro — ogni tema va raccontato attraverso episodi concreti, non descrizioni generali (PDF, sez. 3 e 17)
 - Uso di testimonianze di terzi: sì — clienti, collaboratori, persone aiutate dal protagonista; sempre con consenso o in forma anonima (PDF, sez. 12, coerente con CLAUDE.md)
 - Cosa evitare assolutamente:
+  - **mai usare i trattini lunghi (em dash) nella prosa del manoscritto**: preferire sempre virgole o periodi brevi, regola richiesta esplicitamente da Gabriele (07/12/2026) per non avere un tono riconoscibile come testo generato dall'IA
   - presentare la storia come "formula universale" (PDF, sez. 10)
   - attribuire una partenza "dal nulla" se non corrisponde alla sua esperienza reale (PDF, sez. 2)
   - presumere pregiudizi/ostacoli se non sono effettivamente presenti nella sua esperienza (PDF, sez. 9)
