@@ -1,0 +1,105 @@
+# Piano capitoli e domande di approfondimento
+
+**Stato:** aggiornato dopo 10 vocali ricevuti (Domande 1-10 della traccia, sessioni 03-07/12/2026)
+**Scopo:** tenere insieme, in un unico punto, cosa Brice ha già fissato, cosa manca rispetto all'indice provvisorio, e da dove partire per comporre i capitoli — da aggiornare ad ogni nuovo giro di vocali.
+
+> Riferimenti: `indice-editoriale-di-riferimento.md` (i 16 temi narrativi della traccia PDF) e `02-materiali/interviste-e-trascrizioni/` (trascrizioni complete, una sessione per file).
+
+---
+
+## 1. Punti fermi raccolti finora (fatti e snodi confermati da lui)
+
+**Cronologia essenziale** (coerente tra i vocali, nessuna discrepanza trovata finora):
+- Nasce e cresce in **Camerun**.
+- Perde la madre a circa 10 anni ("I think"), il padre qualche anno dopo. Famiglia d'origine **poligamica**. È il primogenito maschio, 4 figli totali della madre (lui + 3, di cui 1 femmina).
+- Dopo la morte della madre si trasferisce dalla città al **villaggio**, cresciuto dalla **nonna** (figura centrale di tutta la sua infanzia).
+- **26 dicembre 2010** (giorno dopo il suo compleanno, il 25): muore la nonna, mentre lui è al secondo anno di università — è lo "zero" del titolo del libro.
+- **2011**: si laurea in **economia e business management**. Periodo difficile, senza lavoro; si trasferisce in un'altra città, ospitato dalla cugina della madre; avvia un allevamento di pollame ("poultry farm" — vedi nota di trascrizione nel Vocale 10).
+- **2013**: parte per il **Qatar**, grazie all'aiuto economico dello zio **Roland** (che chiama "mio padre"). Il piano iniziale era l'Europa, saltato per difficoltà di visto/ammissione.
+- Primi giorni a Doha: alloggio condiviso, 16 persone in un appartamento di 2 stanze. Si prepara "mentalmente e finanziariamente" prima di partire, grazie ai soldi dello zio.
+- Fa corsi di salute e sicurezza appena arrivato → primo lavoro **~2014**, in un settore diverso da quello attuale (non specificato).
+- Oggi è titolare di una **business management consultancy company** (coerente col TikTok @bt_consultancy_n_servces) — il "cento" del titolo, vissuto come sogno realizzato ma "in continua evoluzione".
+- Mantiene il legame con le radici tramite un gruppo culturale della comunità camerunense a Doha, con incontri mensili.
+
+**Temi/motivi narrativi ricorrenti** (utili come fili conduttori del libro):
+- Lo **specchio**: si parla/motiva guardandosi allo specchio, sia dopo la morte della nonna sia all'arrivo in Qatar ("Bryce, you are going to succeed").
+- Si descrive come **"a fighter"** — parola che usa lui stesso per la svolta del 2013.
+- Impulso imprenditoriale presente fin da bambino: vendita di arachidi a scuola, "call box" telefonico all'università, allevamento di pollame dopo la laurea — un filo coerente fino all'azienda di oggi.
+
+**Persone nominate finora** (da trattare con attenzione quando si scriverà):
+- **Nonna**: nessun nome proprio dato finora.
+- **Zio Roland**: nome reale, ruolo molto positivo — verificare con Brice, al momento di scrivere il capitolo, se è a suo agio con l'uso del nome.
+- **Cugina della madre** (lo ha ospitato prima della partenza): nessun nome.
+- **3 fratelli/sorelle** (1 femmina): nessun nome, nessun dettaglio.
+
+**Punti ancora ambigui, non presunti:**
+- "Aunties and uncles who lived abroad in the city" (Vocale 4): non chiaro se "abroad" = estero o un'altra città del Camerun.
+- Il "settore diverso" in cui ha lavorato appena arrivato in Qatar, prima della consulenza (Vocale 8): non specificato.
+- Età precisa alla morte del padre: non data.
+
+---
+
+## 2. Copertura rispetto all'indice provvisorio (16 temi)
+
+| Tema PDF | Domande traccia | Stato |
+|---|---|---|
+| 1-2. Senso del titolo / progetto | Domande 1-2 | ✅ risposto (Vocali 1-2) |
+| 3. Origini e infanzia | Domande 3-4 | ✅ risposto (Vocali 3-4) |
+| 4. Radici africane e identità | Domanda 5 | ✅ risposto (Vocale 5) |
+| 5. Primi sogni | Domande 6-7 | ✅ risposto (Vocali 6-7) |
+| 6. Studi e competenze | Domanda 8 | ✅ risposto (Vocale 8) |
+| 7. Viaggi | Domanda 9 | ✅ risposto (Vocale 9) |
+| 8. Doha e il Qatar | Domande 10-11 | 🟡 **parziale** — Domanda 10 risposta (Vocale 10), **manca la Domanda 11** (crescita professionale passo-passo, con date) |
+| 9. Integrazione | Domanda 12 | ⚪ da fare |
+| 10. Un riferimento per i connazionali | Domanda 13 | ⚪ da fare |
+| 11. Nascita della visione imprenditoriale | Domande 14-16 | ⚪ da fare |
+| 12. Realizzare i sogni degli altri (nucleo del libro) | Domande 17-18 | ⚪ da fare |
+| 13-14. Dimensione interiore ed errori | Domanda 19 | ⚪ da fare |
+| 15. Presente e futuro | Domanda 20 | ⚪ da fare |
+
+---
+
+## 3. Proposta di struttura capitoli (prima ipotesi, da validare)
+
+Provvisoria per definizione (l'indice vero si fisserà solo a interviste complete, come dice la stessa traccia PDF) — ma già adesso il materiale raccolto si raggruppa bene così:
+
+1. **Capitolo 1 — Le origini** (temi 1-2-3-4, Domande 1-5): il senso del titolo, l'infanzia, la famiglia, le radici. **Materiale sufficiente per una prima bozza.**
+2. **Capitolo 2 — Il sogno e gli studi** (temi 5-6, Domande 6-8): il sogno d'infanzia, il percorso che lo costruisce passo passo, gli studi. **Materiale sufficiente per una prima bozza.**
+3. **Capitolo 3 — Il viaggio e l'arrivo a Doha** (temi 7-8, Domande 9-11): **manca la Domanda 11** per essere completo.
+4. **Capitolo 4 — Integrarsi e diventare un riferimento** (temi 9-10, Domande 12-13): da avviare.
+5. **Capitolo 5 — Diventare imprenditore** (tema 11, Domande 14-16): da avviare.
+6. **Capitolo 6 — Realizzare i sogni degli altri** (tema 12, Domande 17-18): **nucleo distintivo del libro** — da avviare.
+7. **Capitolo 7 — Dubbi, errori e cambiamento** (temi 13-14, Domanda 19): da avviare.
+8. **Capitolo 8 — Il presente e ciò che resta** (tema 15, Domanda 20): probabile chiusura/conclusione.
+
+---
+
+## 4. Raccomandazione: da dove partire
+
+**Capitolo 1 — Le origini** è il più pronto: 5 domande su 5 già risposte, con aneddoti concreti (la nonna, il villaggio, la famiglia poligamica, il Camerun, il gruppo culturale) e un impianto cronologico già coerente. È anche il capitolo di apertura naturale di una biografia.
+
+In alternativa, se preferisci un incipit più "scenico" per agganciare subito il lettore, si potrebbe aprire con la scena dell'arrivo a Doha (16 persone in un appartamento) e poi tornare indietro alle origini — tecnica narrativa comune nei memoir. Ma per **comporre** quel capitolo serve prima la Domanda 11 (ancora mancante). Per questo consiglio di partire a scrivere dal Capitolo 1 (Origini), e intanto raccogliere la Domanda 11 per sbloccare anche il Capitolo 3.
+
+---
+
+## 5. Domande di follow-up consigliate prima di scrivere ogni capitolo
+
+**Per il Capitolo 1 (Origini) — opzionali, arricchiscono ma non bloccano la prima bozza:**
+- Mi racconti un episodio preciso, concreto, vissuto con tua nonna nel villaggio (un momento, un giorno specifico)?
+- La tua famiglia era poligamica: quanto vuoi che il libro ne parli, e c'è qualcosa che vuoi specificare su questo?
+- "I tuoi zii che vivevano all'estero in città" — intendevi un altro Paese o un'altra città del Camerun?
+- Vuoi che i tuoi fratelli/sorelle compaiano nel libro con un nome, o resta meglio non nominarli?
+
+**Per il Capitolo 2 (Sogno e studi) — opzionale:**
+- Mi racconti un cliente o un episodio preciso di quando vendevi arachidi a scuola, o del "call box" all'università?
+
+**Per sbloccare il Capitolo 3 (Doha) — necessaria:**
+- **Domanda 11** della traccia: "Puoi ricostruire con me, passo per passo, la tua crescita professionale a Doha — con le date che ricordi, anche approssimative?"
+- In che settore ha lavorato appena arrivato, prima della consulenza?
+- Vuole che lo zio Roland compaia nel libro con il nome reale?
+
+---
+
+## 6. Prossimo passo operativo
+
+Proposta: iniziare a comporre la **bozza del Capitolo 1** (`01-manoscritto/01-capitoli/`) in inglese, intrecciando le sue parole (citazioni dirette, dove rendono meglio) con la narrazione — restando fedeli alla sinossi editoriale e senza aggiungere nulla che lui non abbia detto. Prima di scriverla, confermare se procedere così o aspettare prima le domande di follow-up opzionali sopra elencate.
