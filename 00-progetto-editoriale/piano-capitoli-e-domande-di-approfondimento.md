@@ -98,6 +98,17 @@ Domande:
 3. Quando parli degli zii che vivevano "all'estero, in città" e vi sostenevano economicamente — intendevi un altro Paese, o un'altra città del Camerun?
 4. I tuoi fratelli e tua sorella: vuoi che compaiano nel libro con i loro nomi, o preferisci che restino senza nome?
 
+**Versione inglese, pronta da inviare a Brice:**
+
+> Brice, I just want to say — thank you for your words so far. This is such a moving way to begin telling the story of your life, and it already feels like the real beginning of the book.
+>
+> Your first answers are perfect for starting to write the opening chapter, the one about your origins. Before we write it, we'd like to ask you a few more questions, so we can make it richer in detail and in real moments.
+>
+> 1. Can you tell me about one specific day, one specific moment, that you spent with your grandmother in the village — where you were, what was happening, what she said or did?
+> 2. You told us your family was polygamous. How much do you want the book to say about this? Is there anything you'd like to specify, or anything you'd rather leave in the background?
+> 3. When you talk about the aunties and uncles who lived "abroad, in the city" and supported you financially — did you mean another country, or another city in Cameroon?
+> 4. Your brothers and your sister — do you want them to appear in the book with their real names, or would you rather they stay unnamed?
+
 **Per il Capitolo 2 (Sogno e studi) — opzionale:**
 - Mi racconti un cliente o un episodio preciso di quando vendevi arachidi a scuola, o del "call box" all'università?
 
