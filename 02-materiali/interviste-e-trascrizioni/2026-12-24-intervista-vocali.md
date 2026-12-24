@@ -26,3 +26,23 @@
 
 - **Risposta rimasta generale**: la domanda chiedeva esplicitamente un episodio preciso ("tell me about a specific incident rather than speaking in general terms"), ma lui ha risposto in termini generali, senza una scena concreta. Da segnare come possibile follow-up futuro, se si vuole arricchire il capitolo con un aneddoto specifico (non obbligatorio, la sua risposta è comunque chiara e utilizzabile così com'è per il tono del libro).
 - Nessun nome o dato da verificare in questa risposta.
+
+---
+
+## Vocale 12 — risposta alla Domanda 13
+
+**Domanda di riferimento:** Traccia domande, Sezione 9 "Un riferimento per i connazionali", Domanda 13, qui citata da lui come "number 9" (stessa numerazione per temi vista nel Vocale 11) — *"In che modo ti senti un riferimento per altri giovani africani che vogliono costruirsi un futuro all'estero, e cosa vorresti che NON pensassero guardando la tua storia (per esempio, che sia stata facile, o una formula da copiare)?"*
+
+### Trascrizione (fedele all'audio)
+
+> Well, I can say that I believe that my journey demonstrates that young Africans can move abroad and achieve more than simply just securing employment. They can become entrepreneurs, they can create opportunities for others, and make meaningful contributions to their host countries, of course, like I'm contributing to my host country, Qatar. However, I would not want anyone to look at my achievements and assume that the journey was easy, or that success happens overnight. It doesn't. Behind every achievement, some sacrifices, discipline, calculated risk, continuous learning, and perseverance, which is what I did. I also do not expect anyone to copy my journey, because everyone has different circumstances, strengths, and opportunities, for sure. Instead, I want my story to inspire young Africans to recognize their own potential, like I did recognize mine, to think beyond conventional limitations and take responsibility in their future. So your background may influence where you begin, but it should never determine how far you can go. That's what I can say.
+
+### A quali temi si collega
+
+- **Tema 10 — Un riferimento per i connazionali** (risposta diretta alla Domanda 13): dice esplicitamente, con parole sue, esattamente ciò che il brief editoriale chiedeva di preservare, cioè non presentare la storia come facile, né come formula universale da copiare. Frase chiave, molto citabile per il libro: *"Your background may influence where you begin, but it should never determine how far you can go."*
+- Coerente al 100% con `brief-e-posizionamento.md` (sez. 6, "cosa evitare assolutamente") senza che gli sia mai stato detto nulla su quel punto: conferma diretta, dalla sua stessa voce, che evitare la "formula universale" non è solo una cautela editoriale ma riflette come lui stesso vuole essere raccontato.
+
+### Note di verifica
+
+- Risposta articolata e molto ben formulata, quasi "da discorso": da verificare, quando si scriverà il capitolo, se preferisce mantenere questo registro più riflessivo o se preferisce un tono più colloquiale, coerente col resto del libro.
+- Nessun nome o dato da verificare in questa risposta.
