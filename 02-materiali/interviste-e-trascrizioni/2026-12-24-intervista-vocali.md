@@ -46,3 +46,28 @@
 
 - Risposta articolata e molto ben formulata, quasi "da discorso": da verificare, quando si scriverà il capitolo, se preferisce mantenere questo registro più riflessivo o se preferisce un tono più colloquiale, coerente col resto del libro.
 - Nessun nome o dato da verificare in questa risposta.
+
+---
+
+## Vocale 13 — risposta alla Domanda 14 (Domande 15-16 ancora aperte)
+
+**Domanda di riferimento:** Traccia domande, Sezione 10 "La nascita della visione imprenditoriale", qui citata da lui come "number 10". Ha letto tutte e 3 le domande della sezione (Domande 14, 15, 16) ma ha risposto nel dettaglio solo alla prima:
+- Domanda 14 — *"Qual è stata la prima opportunità che hai riconosciuto come tale, come l'hai individuata, e cosa ti ha convinto a rischiare?"* → **risposta data**
+- Domanda 15 — *"C'è stata un'occasione importante che invece hai rifiutato? Perché?"* → ripetuta ad alta voce ma **non risposta**
+- Domanda 16 — *"Come scegli le persone con cui lavorare?"* → ripetuta ad alta voce ma **non risposta**
+
+### Trascrizione (fedele all'audio)
+
+> Okay, well, I can say that my entrepreneurial journey in Qatar began in 2017. I remember when I bought my first car, I ordered some decorative car accessories from China, initially for my personal use. Interestingly, people admired my car and frequently asked where I had purchased the accessories. So I recognized their interest as a potential business opportunity. I decided to import more of those products and sell them. What convinced me to take the risk was the genuine demand I had observed, rather than mere speculation about what people might want. So in 2018, I formalized the business by officially registering my first company called Bright Light Empire. However, throughout that journey, I had a bigger ambition. I always dreamt of establishing a consultancy company where I could apply the knowledge I had acquired at the university and practice in my field of study, which is what I'm doing right now. The car accessories business was therefore my entry point into entrepreneurship in Qatar. It taught me an important lesson: sometimes business opportunities emerge from the very simplest experiences of everyday life. What matters is the ability to recognize them and have the courage to act.
+
+### A quali temi si collega
+
+- **Tema 11 — La nascita della visione imprenditoriale** (risposta diretta alla Domanda 14): prima opportunità riconosciuta nel **2017**, a partire da un bisogno personale (accessori decorativi per auto importati dalla Cina) diventato business per la domanda spontanea osservata nelle persone.
+- **2018**: registra ufficialmente la sua prima azienda, **"Bright Light Empire"** — primo nome proprio di società ricevuto nelle interviste, utile a sbloccare la nota di verifica lasciata aperta nel Vocale 6.
+- Conferma che l'azienda di consulenza attuale (quella del TikTok) resta un passo successivo, nato da un'ambizione precedente legata ai suoi studi — da chiarire in futuro quando è nata esattamente la consultancy e se ha un nome diverso da "Bright Light Empire".
+- Aggiorna la cronologia complessiva: laurea 2011 → Qatar 2013 → primo lavoro ~2014 → primo business (accessori auto) 2017 → prima azienda registrata 2018 → poi la consultancy attuale.
+
+### Note di verifica
+
+- **"Bright Light Empire"**: nome proprio di una società, riferito direttamente da lui. Da trattare comunque come dato da verificare formalmente (es. registro camerale) prima di riportarlo nel manoscritto come definitivo, come richiesto dalla traccia PDF.
+- **Domande 15 e 16 restano aperte**: non ha detto se ha rifiutato un'occasione importante, né come sceglie le persone con cui lavora — da richiedere in un prossimo giro se si vuole completare il Tema 11.
