@@ -1,6 +1,6 @@
 # Piano capitoli e domande di approfondimento
 
-**Stato:** aggiornato dopo 10 vocali ricevuti (Domande 1-10 della traccia, sessioni 03-07/12/2026)
+**Stato:** aggiornato dopo 17 vocali ricevuti (Domande 1-10, 12-15, 17-19 risposte; mancano 11, 16, 20 — sessioni 03/12-24/12/2026)
 **Scopo:** tenere insieme, in un unico punto, cosa Brice ha già fissato, cosa manca rispetto all'indice provvisorio, e da dove partire per comporre i capitoli — da aggiornare ad ogni nuovo giro di vocali.
 
 > Riferimenti: `indice-editoriale-di-riferimento.md` (i 16 temi narrativi della traccia PDF) e `02-materiali/interviste-e-trascrizioni/` (trascrizioni complete, una sessione per file).
@@ -52,11 +52,11 @@
 | 6. Studi e competenze | Domanda 8 | ✅ risposto (Vocale 8) |
 | 7. Viaggi | Domanda 9 | ✅ risposto (Vocale 9) |
 | 8. Doha e il Qatar | Domande 10-11 | 🟡 **parziale** — Domanda 10 risposta (Vocale 10), **manca la Domanda 11** (crescita professionale passo-passo, con date) |
-| 9. Integrazione | Domanda 12 | ⚪ da fare |
-| 10. Un riferimento per i connazionali | Domanda 13 | ⚪ da fare |
-| 11. Nascita della visione imprenditoriale | Domande 14-16 | ⚪ da fare |
-| 12. Realizzare i sogni degli altri (nucleo del libro) | Domande 17-18 | ⚪ da fare |
-| 13-14. Dimensione interiore ed errori | Domanda 19 | ⚪ da fare |
+| 9. Integrazione | Domanda 12 | ✅ risposto (Vocale 11), ma in termini generali, senza l'episodio preciso richiesto |
+| 10. Un riferimento per i connazionali | Domanda 13 | ✅ risposto (Vocale 12) |
+| 11. Nascita della visione imprenditoriale | Domande 14-16 | 🟡 **parziale** — Domande 14-15 risposte (Vocali 13-14), **manca la Domanda 16** (come sceglie i collaboratori) |
+| 12. Realizzare i sogni degli altri (nucleo del libro) | Domande 17-18 | ✅ risposto (Vocali 15-16), ma consenso sui nomi (Q-Glide) non confermato, e Domanda 18 rimasta generale |
+| 13-14. Dimensione interiore ed errori | Domanda 19 | ✅ risposto (Vocale 17) — materiale molto delicato, consensi da confermare (vedi sezione 6) |
 | 15. Presente e futuro | Domanda 20 | ⚪ da fare |
 
 ---
@@ -121,6 +121,27 @@ Domande:
 
 ---
 
-## 6. Prossimo passo operativo
+## 6. Domande di consenso e chiarimento ancora aperte (lista unica, da porre man mano)
+
+> Elenco cumulativo tenuto in un unico punto, come richiesto da Gabriele il 24/12/2026 — non vanno fatte tutte insieme, ma tenute pronte per quando serviranno, capitolo per capitolo.
+
+**Domande di contenuto ancora mancanti dalla traccia originale:**
+- Domanda 11 (Capitolo 3, Doha): crescita professionale passo-passo, con le date.
+- Domanda 16 (Capitolo 5, nascita dell'impresa): come sceglie le persone con cui lavorare.
+- Domanda 20 (Capitolo 8, presente e futuro): obiettivi futuri, cosa vuole che resti di lui.
+
+**Conferme di consenso sui nomi (da chiedere prima di scrivere i capitoli coinvolti):**
+- **Capitolo 1 (Origini)**: un episodio concreto con la nonna; quanto approfondire la famiglia poligamica; chiarire "zii all'estero, in città" (altro Paese o altra città del Camerun?); se nominare fratelli e sorella.
+- **Capitolo 3 (Doha)**: se può comparire il nome reale dello zio Roland.
+- **Capitolo 6 (Realizzare i sogni degli altri)**: se può comparire il nome dell'amico e/o della società **Q-Glide**, o se l'episodio va reso anonimo.
+- **Capitolo 7 (Dimensione interiore, Vocale 17)**, le tre conferme più delicate finora:
+  1. Se vuole davvero nominare i suoi due figli, **Charlotte e Bryson** (sono minori).
+  2. Se è a suo agio con l'uso del nome reale della moglie attuale, **Sylvie Samakeri**.
+  3. Come vuole gestire la menzione della gravidanza in corso, anche in base ai tempi di pubblicazione del libro.
+- Se vuole una cifra precisa o un ordine di grandezza volutamente vago per le perdite economiche (truffa 2022, debiti) raccontate nel Vocale 17.
+
+---
+
+## 7. Prossimo passo operativo
 
 Proposta: iniziare a comporre la **bozza del Capitolo 1** (`01-manoscritto/01-capitoli/`) in inglese, intrecciando le sue parole (citazioni dirette, dove rendono meglio) con la narrazione — restando fedeli alla sinossi editoriale e senza aggiungere nulla che lui non abbia detto. Prima di scriverla, confermare se procedere così o aspettare prima le domande di follow-up opzionali sopra elencate.
