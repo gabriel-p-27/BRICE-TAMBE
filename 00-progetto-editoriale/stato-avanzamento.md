@@ -4,7 +4,7 @@
 
 | Sezione | Stato | Parole | Note |
 |---|---|---|---|
-| Interviste biografiche | 🟡 | — | Avviate 03/12/2026 — 16 vocali ricevuti e trascritti (Domande 1-10, 12-15, 17-18), mancano Domande 11, 16, 19-20 |
+| Interviste biografiche | 🟡 | — | Avviate 03/12/2026 — 17 vocali ricevuti e trascritti (Domande 1-10, 12-15, 17-19), mancano Domande 11, 16, 20 |
 | Prefazione | ⚪ | — | |
 | Nota dell'autore | ⚪ | — | |
 | Introduzione | ⚪ | — | |
@@ -26,4 +26,4 @@
 
 **24/12/2026**: Brice riprende con gli auguri di Natale in anticipo e risponde a 6 domande in questa sessione (Domande 12-15, 17-18), saltando la Domanda 11 e la Domanda 16 (ancora aperte). Punti principali: nessun pregiudizio incontrato a Doha, risposta generale (Domanda 12); non vuole che la sua storia sia vista come "formula universale" (Domanda 13, frase molto citabile); prima opportunità imprenditoriale nel 2017, prima società "Bright Light Empire" nel 2018 (Domanda 14); ha rifiutato di tornare a fare il dipendente come safety manager in edilizia, risolvendo così il "settore diverso" rimasto aperto dal Vocale 8 (Domanda 15); **ha raccontato il caso Q-Glide per il capitolo nucleo "Realizzare i sogni degli altri" (Domanda 17), ma senza rispondere alla domanda sul consenso a usare nomi**, da chiedere esplicitamente prima di scrivere quel capitolo; risposta generale anche alla Domanda 18 (nessun secondo caso specifico). Vedi `02-materiali/interviste-e-trascrizioni/2026-12-24-intervista-vocali.md`. Restano aperte le Domande 11, 16, 19-20.
 
-Ricevuta anche la **Domanda 19** (tema "Dimensione interiore ed errori"), vocale interrotto a metà: racconta le difficoltà finanziarie della prima società, Bright Light Empire, aggravate dal COVID-19, e una truffa subita nel 2022 (un agente a Dubai sparito con il denaro, circa 80.000+ riyal, cifra riferita con incertezza da lui stesso). Materiale molto delicato, in attesa del seguito del vocale prima di considerarlo completo.
+Ricevuta e completata la **Domanda 19** (tema "Dimensione interiore ed errori"): racconta il crollo della prima società (Bright Light Empire, aggravato dal COVID-19 e da una truffa nel 2022, circa 80.000+ riyal), i debiti sfociati in procedimenti giudiziari, e in parallelo il divorzio dalla moglie dell'epoca (2022), dopo un disaccordo sulla scelta di far studiare i figli in Camerun. Racconta poi di essersi rifatto una vita con la moglie attuale, Sylvie Samakeri, e di avere 2 figli (Charlotte e Bryson) dal matrimonio precedente. Menziona anche una gravidanza in corso della moglie attuale. **Materiale estremamente delicato**: nomi di minori e della moglie attuale, e un'informazione privata (gravidanza) da confermare esplicitamente con Brice prima che entrino nel manoscritto — vedi le note nel file di sessione.
