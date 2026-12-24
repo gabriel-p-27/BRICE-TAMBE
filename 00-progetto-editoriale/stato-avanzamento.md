@@ -4,7 +4,7 @@
 
 | Sezione | Stato | Parole | Note |
 |---|---|---|---|
-| Interviste biografiche | 🟡 | — | Avviate 03/12/2026 — 14 vocali ricevuti e trascritti (Domande 1-10, 12-15), mancano Domande 11, 16-20 |
+| Interviste biografiche | 🟡 | — | Avviate 03/12/2026 — 16 vocali ricevuti e trascritti (Domande 1-10, 12-15, 17-18), mancano Domande 11, 16, 19-20 |
 | Prefazione | ⚪ | — | |
 | Nota dell'autore | ⚪ | — | |
 | Introduzione | ⚪ | — | |
@@ -24,4 +24,6 @@
 
 **16/12/2026**: Brice risponde dopo una pausa (molto carico di lavoro da parte sua), si scusa e conferma di voler riprendere. Dice che prima finirà di rispondere alle domande della traccia originale rimaste a metà (Domande 11-20, interrotte dopo la Domanda 10), e poi passerà alle 4 domande di approfondimento per il Capitolo 1 inviate il 07/12. Nessun nuovo materiale narrativo in questo messaggio, solo conferma di impegno a proseguire. Prossimo passo: aspettare i prossimi vocali, probabilmente a partire dalla Domanda 11.
 
-**24/12/2026**: Brice riprende con gli auguri di Natale in anticipo e risponde alla **Domanda 12** (tema "Integrazione"), saltando per ora la Domanda 11 (crescita professionale passo passo). Dice di non aver mai incontrato pregiudizi o diffidenza a Doha, risposta però rimasta generale, senza l'episodio preciso richiesto dalla domanda — segnato come possibile follow-up non prioritario. Vedi `02-materiali/interviste-e-trascrizioni/2026-12-24-intervista-vocali.md`. Restano aperte le Domande 11 e 13-20.
+**24/12/2026**: Brice riprende con gli auguri di Natale in anticipo e risponde a 6 domande in questa sessione (Domande 12-15, 17-18), saltando la Domanda 11 e la Domanda 16 (ancora aperte). Punti principali: nessun pregiudizio incontrato a Doha, risposta generale (Domanda 12); non vuole che la sua storia sia vista come "formula universale" (Domanda 13, frase molto citabile); prima opportunità imprenditoriale nel 2017, prima società "Bright Light Empire" nel 2018 (Domanda 14); ha rifiutato di tornare a fare il dipendente come safety manager in edilizia, risolvendo così il "settore diverso" rimasto aperto dal Vocale 8 (Domanda 15); **ha raccontato il caso Q-Glide per il capitolo nucleo "Realizzare i sogni degli altri" (Domanda 17), ma senza rispondere alla domanda sul consenso a usare nomi**, da chiedere esplicitamente prima di scrivere quel capitolo; risposta generale anche alla Domanda 18 (nessun secondo caso specifico). Vedi `02-materiali/interviste-e-trascrizioni/2026-12-24-intervista-vocali.md`. Restano aperte le Domande 11, 16, 19-20.
+
+Ricevuta anche la **Domanda 19** (tema "Dimensione interiore ed errori"), vocale interrotto a metà: racconta le difficoltà finanziarie della prima società, Bright Light Empire, aggravate dal COVID-19, e una truffa subita nel 2022 (un agente a Dubai sparito con il denaro, circa 80.000+ riyal, cifra riferita con incertezza da lui stesso). Materiale molto delicato, in attesa del seguito del vocale prima di considerarlo completo.
