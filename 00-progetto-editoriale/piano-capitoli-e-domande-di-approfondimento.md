@@ -1,6 +1,6 @@
 # Piano capitoli e domande di approfondimento
 
-**Stato:** aggiornato dopo 17 vocali ricevuti (Domande 1-10, 12-15, 17-19 risposte; mancano 11, 16, 20 — sessioni 03/12-24/12/2026)
+**Stato:** aggiornato dopo 18 vocali ricevuti — primo giro della traccia concluso: risposte alle Domande 1-10, 12-15, 17-20; mancano solo le Domande 11 e 16 (sessioni 03/12-24/12/2026)
 **Scopo:** tenere insieme, in un unico punto, cosa Brice ha già fissato, cosa manca rispetto all'indice provvisorio, e da dove partire per comporre i capitoli — da aggiornare ad ogni nuovo giro di vocali.
 
 > Riferimenti: `indice-editoriale-di-riferimento.md` (i 16 temi narrativi della traccia PDF) e `02-materiali/interviste-e-trascrizioni/` (trascrizioni complete, una sessione per file).
@@ -57,7 +57,7 @@
 | 11. Nascita della visione imprenditoriale | Domande 14-16 | 🟡 **parziale** — Domande 14-15 risposte (Vocali 13-14), **manca la Domanda 16** (come sceglie i collaboratori) |
 | 12. Realizzare i sogni degli altri (nucleo del libro) | Domande 17-18 | ✅ risposto (Vocali 15-16), ma consenso sui nomi (Q-Glide) non confermato, e Domanda 18 rimasta generale |
 | 13-14. Dimensione interiore ed errori | Domanda 19 | ✅ risposto (Vocale 17) — materiale molto delicato, consensi da confermare (vedi sezione 6) |
-| 15. Presente e futuro | Domanda 20 | ⚪ da fare |
+| 15. Presente e futuro | Domanda 20 | ✅ risposto (Vocale 18) — Brice dichiara concluso il primo giro di domande |
 
 ---
 
@@ -125,10 +125,9 @@ Domande:
 
 > Elenco cumulativo tenuto in un unico punto, come richiesto da Gabriele il 24/12/2026 — non vanno fatte tutte insieme, ma tenute pronte per quando serviranno, capitolo per capitolo.
 
-**Domande di contenuto ancora mancanti dalla traccia originale:**
+**Domande di contenuto ancora mancanti dalla traccia originale** (Brice considera concluso il primo giro, ma queste due sono rimaste senza risposta):
 - Domanda 11 (Capitolo 3, Doha): crescita professionale passo-passo, con le date.
 - Domanda 16 (Capitolo 5, nascita dell'impresa): come sceglie le persone con cui lavorare.
-- Domanda 20 (Capitolo 8, presente e futuro): obiettivi futuri, cosa vuole che resti di lui.
 
 **Conferme di consenso sui nomi (da chiedere prima di scrivere i capitoli coinvolti):**
 - **Capitolo 1 (Origini)**: un episodio concreto con la nonna; quanto approfondire la famiglia poligamica; chiarire "zii all'estero, in città" (altro Paese o altra città del Camerun?); se nominare fratelli e sorella.
@@ -139,6 +138,7 @@ Domande:
   2. Se è a suo agio con l'uso del nome reale della moglie attuale, **Sylvie Samakeri**.
   3. Come vuole gestire la menzione della gravidanza in corso, anche in base ai tempi di pubblicazione del libro.
 - Se vuole una cifra precisa o un ordine di grandezza volutamente vago per le perdite economiche (truffa 2022, debiti) raccontate nel Vocale 17.
+- **Capitolo 8 (Presente e futuro)**: il numero "oltre 300 aziende facilitate in Qatar" (Vocale 18) andrà verificato formalmente prima di riportarlo come cifra definitiva.
 
 ---
 
