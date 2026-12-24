@@ -71,3 +71,22 @@
 
 - **"Bright Light Empire"**: nome proprio di una società, riferito direttamente da lui. Da trattare comunque come dato da verificare formalmente (es. registro camerale) prima di riportarlo nel manoscritto come definitivo, come richiesto dalla traccia PDF.
 - **Domande 15 e 16 restano aperte**: non ha detto se ha rifiutato un'occasione importante, né come sceglie le persone con cui lavora — da richiedere in un prossimo giro se si vuole completare il Tema 11.
+
+---
+
+## Vocale 14 — risposta alla Domanda 15
+
+**Domanda di riferimento:** Traccia domande, Sezione 10 "La nascita della visione imprenditoriale", Domanda 15, qui citata da lui come "sub 15" — *"C'è stata un'occasione importante che invece hai rifiutato? Perché?"*
+
+### Trascrizione (fedele all'audio)
+
+> Anyways, my dear friends, all I can say is that I believe that not every opportunity is worth pursuing, regardless of how financially attractive it may appear. What I do normally is I evaluate opportunities based on their alignment with my long-term visions, personal values, and professional ambitions, I can say. So my ultimate ambition was to establish a consultancy company. Therefore, I believe it is important to remain focused rather than pursue every opportunity that comes my way. Sometimes knowing what to turn down is just as important as knowing what to pursue. So I consider entrepreneurship requires not only the courage to take risk, but also the discipline to say no to certain opportunities. That's what I can say. Because although I had opened my first company, and then now this consultancy company, which was my biggest dream, I can say that I turned down some opportunities to go back into the safety field. Remember, I had told you in the previous questions how I started my journey here in Qatar, how I started work as a safety manager. So after opening my consultancy company, I had some opportunities to go back to the construction field and still work as a safety manager with a salary, but I turned those opportunities down and focused on my business, which is, I can say that by the grace of God, it's successful.
+
+### A quali temi si collega
+
+- **Tema 11 — La nascita della visione imprenditoriale** (risposta diretta alla Domanda 15): valuta le opportunità in base ad allineamento con visione a lungo termine, valori personali e ambizioni professionali, non solo in base all'attrattiva economica. Ha rifiutato più occasioni di tornare a lavorare come dipendente con stipendio fisso, per restare concentrato sulla sua azienda di consulenza.
+- **Risolve un punto lasciato aperto nel Vocale 8** (04/12, Domanda 8): il "settore diverso" in cui aveva lavorato appena arrivato in Qatar, prima della consulenza, era quello della **sicurezza sul lavoro in edilizia ("safety manager" nel settore delle costruzioni)** — coerente con i corsi di salute e sicurezza raccontati nel Vocale 10.
+
+### Note di verifica
+
+- Nessun nome o dato documentabile da verificare in questa risposta, oltre al ruolo professionale già confermato ("safety manager" in edilizia), coerente con quanto raccontato nei Vocali 8 e 10.

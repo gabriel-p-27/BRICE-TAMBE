@@ -114,4 +114,4 @@
 ### Note di verifica
 
 - Titolo di studio ("economics and business management") riferito direttamente da lui — resta comunque da verificare formalmente (università, anno di laurea) prima di riportarlo come dato definitivo nel libro, come richiesto dalla traccia PDF.
-- Il "settore diverso" lavorato appena arrivato in Qatar non è specificato — da chiedere se rilevante per il capitolo su Doha.
+- Il "settore diverso" lavorato appena arrivato in Qatar non è specificato — **risolto nel Vocale 14 (24/12/2026, Domanda 15): ha lavorato come "safety manager" nel settore delle costruzioni**, coerente con i corsi di salute e sicurezza del Vocale 10.
