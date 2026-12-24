@@ -4,7 +4,7 @@
 
 | Sezione | Stato | Parole | Note |
 |---|---|---|---|
-| Interviste biografiche | 🟡 | — | Avviate 03/12/2026 — 10 vocali ricevuti e trascritti (Domande 1-10), primo giro quasi completo (mancano Domande 11-20) |
+| Interviste biografiche | 🟡 | — | Avviate 03/12/2026 — 11 vocali ricevuti e trascritti (Domande 1-10 e 12), mancano Domande 11 e 13-20 |
 | Prefazione | ⚪ | — | |
 | Nota dell'autore | ⚪ | — | |
 | Introduzione | ⚪ | — | |
@@ -23,3 +23,5 @@
 **07/12/2026**: completate le prime 10 domande della traccia (Domande 1-10, Vocali 1-10). Creato `piano-capitoli-e-domande-di-approfondimento.md` con la sintesi dei punti fermi raccolti, la copertura rispetto ai 16 temi dell'indice provvisorio, e una prima proposta di struttura in 8 capitoli. Raccomandazione: iniziare a comporre il Capitolo 1 ("Le origini") dato che le Domande 1-5 coprono già abbastanza materiale; manca la Domanda 11 per sbloccare il Capitolo 3 (Doha). Fissati 3 motivi narrativi di tutto il libro (lo zero, lo specchio, l'istinto). Inviate a Brice le 4 domande di approfondimento per il Capitolo 1 (nome confermato: **Brice**, con la "i", non "Bryce"). Prossimo passo: decidere con Gabriele da quale capitolo iniziare a scrivere davvero, e proseguire il secondo giro di domande (11-20).
 
 **16/12/2026**: Brice risponde dopo una pausa (molto carico di lavoro da parte sua), si scusa e conferma di voler riprendere. Dice che prima finirà di rispondere alle domande della traccia originale rimaste a metà (Domande 11-20, interrotte dopo la Domanda 10), e poi passerà alle 4 domande di approfondimento per il Capitolo 1 inviate il 07/12. Nessun nuovo materiale narrativo in questo messaggio, solo conferma di impegno a proseguire. Prossimo passo: aspettare i prossimi vocali, probabilmente a partire dalla Domanda 11.
+
+**24/12/2026**: Brice riprende con gli auguri di Natale in anticipo e risponde alla **Domanda 12** (tema "Integrazione"), saltando per ora la Domanda 11 (crescita professionale passo passo). Dice di non aver mai incontrato pregiudizi o diffidenza a Doha, risposta però rimasta generale, senza l'episodio preciso richiesto dalla domanda — segnato come possibile follow-up non prioritario. Vedi `02-materiali/interviste-e-trascrizioni/2026-12-24-intervista-vocali.md`. Restano aperte le Domande 11 e 13-20.
