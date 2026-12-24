@@ -86,7 +86,7 @@ In alternativa, se preferisci un incipit più "scenico" per agganciare subito il
 
 ## 5. Domande di follow-up consigliate prima di scrivere ogni capitolo
 
-**Per il Capitolo 1 (Origini) — round 2, confermate il 07/12/2026, da inviare a Brice:**
+**Per il Capitolo 1 (Origini) — round 2, confermate il 07/12/2026; inviate a Brice via WhatsApp il 24/12/2026 (ore 18:01-18:03) dall'account "Brice Tambe Consultancy and Services"; lui ha risposto "So we are left with this" confermando la ricezione — risposte ancora in attesa:**
 
 Breve spiegazione da anteporre (da tradurre in inglese insieme alle domande):
 
