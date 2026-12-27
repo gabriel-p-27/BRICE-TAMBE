@@ -8,7 +8,7 @@
 | Prefazione | ⚪ | — | |
 | Nota dell'autore | ⚪ | — | |
 | Introduzione | ⚪ | — | |
-| Capitoli (da costruire dopo le interviste, vedi indice provvisorio a 18 temi) | ⚪ | — | |
+| Capitoli (da costruire dopo le interviste, vedi indice provvisorio a 18 temi) | 🟡 | ~1.650 | Capitolo 1 "Zero" in bozza, vedi `01-manoscritto/01-capitoli/capitolo-01-zero.md` |
 | Conclusione | ⚪ | — | |
 | Ringraziamenti | ⚪ | — | |
 | Chi è Brice Tambe | ⚪ | — | |
@@ -30,4 +30,6 @@ Ricevuta e completata la **Domanda 19** (tema "Dimensione interiore ed errori"):
 
 Ricevuta infine la **Domanda 20** (ultima della traccia originale, tema "Presente e ciò che resta"): obiettivi futuri (istituzione sostenibile, espansione consulenza, investimenti immobiliari in Camerun), valori per i figli, ed eredità definita esplicitamente come "aver aiutato altri a realizzare i propri sogni" — in piena coerenza col nucleo del libro. Brice stesso dichiara concluso il primo giro di domande. Restano tecnicamente senza risposta solo le Domande 11 e 16 (passate senza risposta esplicita durante i vocali). Vedi `piano-capitoli-e-domande-di-approfondimento.md` per l'elenco completo delle domande di follow-up e consenso ancora aperte.
 
-**27/12/2026**: Brice condivide di sua iniziativa un testo scritto molto dettagliato sul giorno della morte della nonna (26/12/2010) — risolve da solo, con grande ricchezza di dettagli, la Domanda 1 di approfondimento del Capitolo 1 (episodio concreto con la nonna), che non va più richiesta. Nuovo dato geografico: era a Mamfe (Camerun) per il compleanno. Vedi `02-materiali/interviste-e-trascrizioni/2026-12-27-racconto-condiviso-nonna.md`. Da chiedere: se il testo era già un post pubblico, e se vuole condividere la foto della nonna menzionata.
+**27/12/2026**: Brice condivide di sua iniziativa un testo scritto molto dettagliato sul giorno della morte della nonna (26/12/2010) — risolve da solo, con grande ricchezza di dettagli, la Domanda 1 di approfondimento del Capitolo 1 (episodio concreto con la nonna), che non va più richiesta. Nuovo dato geografico: era a Mamfe (Camerun) per il compleanno. Vedi `02-materiali/interviste-e-trascrizioni/2026-12-27-racconto-condiviso-nonna.md`. Da chiedere: se vuole condividere la foto della nonna menzionata (la domanda sulla pubblicazione precedente non serve, su indicazione di Gabriele).
+
+Scritta la **prima bozza del Capitolo 1 ("Zero")**, in inglese, prima persona, basata sui Vocali 1-5 e sul tributo del 27/12 — vedi `01-manoscritto/01-capitoli/capitolo-01-zero.md`. Restano prudentemente fuori i punti ancora senza conferma (famiglia poligamica in dettaglio, nomi fratelli, "zii all'estero"): da integrare in revisione quando arriveranno le risposte.
