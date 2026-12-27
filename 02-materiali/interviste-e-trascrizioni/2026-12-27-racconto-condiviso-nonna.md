@@ -48,7 +48,7 @@ Questo testo **risponde da solo, in modo completo e molto più ricco, alla Doman
 
 ## Note di verifica e domande aperte
 
-- **Provenienza del testo**: non è chiaro se sia un post già pubblicato sui social (e quindi già pubblico) o un testo scritto apposta per essere condiviso con noi — da chiedere a Brice, utile anche per capire se possiamo citarlo liberamente o se preferisce una rielaborazione.
+- **Provenienza e consenso confermati da Brice (27/12/2026)**: *"It's a tribute I wrote for my grandma. I think it could be important for the book."* — conferma di suo pugno che è un suo testo (un tributo scritto per la nonna) e che è d'accordo a usarlo per il libro. Resta da chiarire solo se era già un post pubblico altrove, ma il consenso a usarlo nel libro è già dato esplicitamente.
 - **Foto della nonna**: menziona una foto scattata il giorno prima della sua morte — chiedere se vuole che venga usata nel libro (andrebbe in `02-materiali/immagini-e-media/`).
 - **Cugina presente alla scena**: nessun nome, nessuna azione necessaria per ora.
 - Nessuna cifra o dato documentabile da verificare in questo testo, a parte il nome del luogo (Mamfe), riferito con sicurezza.
