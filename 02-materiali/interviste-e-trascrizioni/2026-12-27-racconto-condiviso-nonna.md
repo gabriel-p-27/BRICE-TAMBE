@@ -48,7 +48,7 @@ Questo testo **risponde da solo, in modo completo e molto più ricco, alla Doman
 
 ## Note di verifica e domande aperte
 
-- **Provenienza e consenso confermati da Brice (27/12/2026)**: *"It's a tribute I wrote for my grandma. I think it could be important for the book."* — conferma di suo pugno che è un suo testo (un tributo scritto per la nonna) e che è d'accordo a usarlo per il libro. Resta da chiarire solo se era già un post pubblico altrove, ma il consenso a usarlo nel libro è già dato esplicitamente.
+- **Provenienza e consenso confermati da Brice (27/12/2026)**: *"It's a tribute I wrote for my grandma. I think it could be important for the book."* — conferma di suo pugno che è un suo testo e che è d'accordo a usarlo per il libro. Il testo stesso lascia capire quando è stato scritto, anche senza dichiararlo esplicitamente: dice "for 16 years I have never recovered... but yesterday I finally opened up to my wife... today I have decided to let go of the pain" — 2010 + 16 anni = 26/12/2026, cioè l'anniversario appena trascorso quando l'ha condiviso con noi (27/12/2026). Non è quindi un testo vecchio recuperato, ma scritto proprio in questi giorni, per il 16° anniversario. Resta solo da chiarire, se utile, se lo ha anche pubblicato altrove (social) o se è rimasto privato.
 - **Foto della nonna**: menziona una foto scattata il giorno prima della sua morte — chiedere se vuole che venga usata nel libro (andrebbe in `02-materiali/immagini-e-media/`).
 - **Cugina presente alla scena**: nessun nome, nessuna azione necessaria per ora.
 - Nessuna cifra o dato documentabile da verificare in questo testo, a parte il nome del luogo (Mamfe), riferito con sicurezza.
