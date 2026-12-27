@@ -93,7 +93,7 @@ Breve spiegazione da anteporre (da tradurre in inglese insieme alle domande):
 > Le tue prime risposte sono perfette per iniziare a scrivere il primo capitolo del libro, quello sulle tue origini. Prima di scriverlo vorremmo farti qualche domanda in più, per renderlo più ricco di dettagli ed episodi concreti.
 
 Domande:
-1. Mi racconti un episodio preciso, un giorno specifico, vissuto con tua nonna nel villaggio — dove eravate, cosa stava succedendo, cosa ha detto o fatto?
+1. ~~Mi racconti un episodio preciso, un giorno specifico, vissuto con tua nonna nel villaggio~~ — **risolta il 27/12/2026**: Brice ha condiviso di sua iniziativa un testo scritto molto dettagliato su quel giorno (26/12/2010), vedi `02-materiali/interviste-e-trascrizioni/2026-12-27-racconto-condiviso-nonna.md`. Non va richiesta di nuovo.
 2. Ci hai raccontato che la tua famiglia era poligamica. Quanto vuoi che il libro ne parli? C'è qualcosa che vuoi specificare, o qualcosa che preferisci lasciare sullo sfondo?
 3. Quando parli degli zii che vivevano "all'estero, in città" e vi sostenevano economicamente — intendevi un altro Paese, o un'altra città del Camerun?
 4. I tuoi fratelli e tua sorella: vuoi che compaiano nel libro con i loro nomi, o preferisci che restino senza nome?
@@ -130,7 +130,7 @@ Domande:
 - Domanda 16 (Capitolo 5, nascita dell'impresa): come sceglie le persone con cui lavorare.
 
 **Conferme di consenso sui nomi (da chiedere prima di scrivere i capitoli coinvolti):**
-- **Capitolo 1 (Origini)**: un episodio concreto con la nonna; quanto approfondire la famiglia poligamica; chiarire "zii all'estero, in città" (altro Paese o altra città del Camerun?); se nominare fratelli e sorella.
+- **Capitolo 1 (Origini)**: ~~un episodio concreto con la nonna~~ (risolto, vedi sopra); quanto approfondire la famiglia poligamica; chiarire "zii all'estero, in città" (altro Paese o altra città del Camerun?); se nominare fratelli e sorella; chiedere se il testo sulla nonna del 27/12 era già un post pubblico sui social o scritto apposta per noi; se vuole condividere la foto della nonna menzionata nel testo.
 - **Capitolo 3 (Doha)**: se può comparire il nome reale dello zio Roland.
 - **Capitolo 6 (Realizzare i sogni degli altri)**: se può comparire il nome dell'amico e/o della società **Q-Glide**, o se l'episodio va reso anonimo.
 - **Capitolo 7 (Dimensione interiore, Vocale 17)**, le tre conferme più delicate finora:
